@@ -19,11 +19,12 @@ This wiki is a supplement only.
 * 5.1  removed “Sensitivity” eMTB”, replaced with -> “eMTB assist level 1”
 * 5.x  added “eMTB assist level x” until 9 + 1
 * 10.4  removed "Cadence sensor mode", replaced with -> "Coaster brake torque threshold"
-* 10.9  added " Min current ADC step”
+* 10.9  added "Motor deceleration”
 * 10.10 added "Pedal torque ADC offset”
 * 10.11 added "Pedal torque ADC max"
 * 10.12 added "Startup Boost torque factor"
 * 10.13 added "Startup Boost cadence step"
+* 10.14 added “Field Weakening” enabled/disabled
 * 11.7  removed "Cadence sensor magnet pulse percentage", replaced with -> “Pedal torque delta”
 
 The choice of assistance mode is in the main screen.
@@ -111,10 +112,9 @@ This can cause greater transmission stress.
 0 = Disabled, X = Enabled and sensitivity of the torque to be applied for braking. Value from 15 to 40.
 Disable if you do not have a coaster brake motor.
 
-10.9 - Min current ADC step
+10.9 - Motor deceleration
 
-Minimum current value (ADC step) maintained during pedal movement, even without any force detected by the torque sensor. Useful for immediate resumption of assistance after a break.
-Value 0=disabled, 1=0.16, 2=0.32, 3=0.48 Amp.
+Motor deceleration. Set to zero, the default deceleration ramp is active, the minimum deceleration ramp set to 100% (faster stop).
 
 10.10 - Pedal torque ADC offset (no weight)
 
@@ -144,6 +144,11 @@ Recommended value 250, maximum 500.
 
 It is used to calculate the decrease in the boost torque factor as the cadence increases, until extinction.
 Recommended value 25. Limits from 10 to 50, higher value = shorter effect.
+
+10.14 - Field Weakening
+
+Enabled / Disabled. The field weakening function increases the motor cadence (up to 120 RPM when possible) but there is also a loss of efficiency.
+If enabled, field weakening is automatically activated when the PWM value is greater than 100%.
 
 11.7 – Pedal torque delta
 
