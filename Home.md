@@ -1,4 +1,4 @@
-Welcome to the open source firmware TSDZ2-Smart-EBike-LCD3 wiki!
+Welcome to the open source firmware TSDZ2-Smart-EBike-v20.1C.3-LCD3 wiki!
 
 Before using the software, please read the following instructions and the display wiki carefully:
 
