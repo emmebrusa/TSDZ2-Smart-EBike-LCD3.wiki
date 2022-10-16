@@ -2,7 +2,7 @@ Welcome to the open source firmware TSDZ2-Smart-EBike-v20.1C.3-LCD3 wiki!
 
 Before using the software, please read the following instructions and the display wiki carefully:
 
-https://github.com/OpenSourceEBike/TSDZ2_wiki/wiki/0.20.0-(DEVELOPMENT)-%7C-KT-LCD3-%7C-TSDZ2-%7C-Manual#Configuration_Menu
+https://github.com/emmebrusa/TSDZ2-Smart-EBike-LCD3/blob/master/manuals/Wiki%20KT%20LCD3%20TSDZ2%20V20.1C.4.pdf
 
 This wiki is a supplement only.
 
